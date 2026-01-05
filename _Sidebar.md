@@ -27,4 +27,11 @@
 ## 🧩 Advanced
 - [[System Status]]
 - [[Security & Rate Limiting]]
--
+- [[Slash Commands]]
+
+---
+
+## ❓ Help
+- [[Troubleshooting]]
+- [[FAQ]]
+- [[Contact / Credits]]
