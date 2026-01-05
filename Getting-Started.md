@@ -32,3 +32,27 @@ See the Developer Guide page.
 
 Type commands directly into chat:
 
+---
+
+## Uploading Files
+
+Mist.AI supports:
+
+- PDF
+- TXT
+- DOCX
+- JSON
+- Images
+
+Upload a file and ask questions about its contents.
+
+---
+
+## PWA Mobile App
+
+You can install Mist.AI like an app.
+
+1. Open https://mistai.org on your phone
+2. Tap **Add to Home Screen**
+3. Launch Mist.AI like any app
+
